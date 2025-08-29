@@ -1,1 +1,1 @@
-This is where you find netwrok stuff
+This is where you find network stuff (I'm still figuring this out my bad)
