@@ -1,1 +1,1 @@
-[installing a virtual machine](https://github.com/jackbemis/Tech-Journal/wiki/Installing-virtual-machine)
+[installing a virtual machine](https://github.com/jackbemis/Tech-Journal/wiki/Installing-a-virtual-machine)
