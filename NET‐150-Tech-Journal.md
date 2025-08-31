@@ -1,1 +1,1 @@
-This is where you find network stuff (I'm still figuring this out my bad)
+[Creating a virtual machine](https://github.com/jackbemis/Tech-Journal/wiki/Installing-virtual-machine)
