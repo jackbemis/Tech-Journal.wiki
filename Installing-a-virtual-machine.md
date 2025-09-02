@@ -1,6 +1,6 @@
 Virtual Machine Installation
 
-- Navigate to VMware and find "Open Virtual machine"
+- Navigate to VMware and find "Open Virtual Machine"
 - Import the ISO listed and wait for it to finish.
-- enter the VM with username and password.
-- when exit VM and make sure it not running.
+- Enter the VM with username and password.
+- When finished, exit the VM and make sure it is not running.
