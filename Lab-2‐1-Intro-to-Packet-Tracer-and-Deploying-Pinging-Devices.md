@@ -14,7 +14,7 @@ In this lab, I had to utilize Cisco Packet Tracer in order to complete a given L
 
 * When you're in the interface, press "Command prompt".
 
-
+I encountered no issues or problems during the completion of this lab.
 ***
 
 1. How do you deploy workstations and switches in Packet Tracer?
