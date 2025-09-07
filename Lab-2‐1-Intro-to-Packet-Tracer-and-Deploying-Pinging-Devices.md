@@ -4,7 +4,8 @@ In this lab, I had to utilize Cisco Packet Tracer in order to complete a given L
 
 * To find the 2060 switches, click the folder that says "miscellaneous".
 
-*  
+*  To find computers, click on the monitor and tower icon titled "end devices" and find the desired device.
+
 
 
 
@@ -13,7 +14,7 @@ In this lab, I had to utilize Cisco Packet Tracer in order to complete a given L
 
 ***
 
-2. How do connect these devices with cables?
+2. How to connect these devices with cables?
 * answer
 
 ***
