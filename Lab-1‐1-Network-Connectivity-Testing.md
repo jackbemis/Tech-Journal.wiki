@@ -13,7 +13,3 @@ In this lab, I had to use various commands in PowerShell to find data related to
 * Use Control+C to get out of nslookup so other commands can work.
 
 Throughout this lab, no problems or issues occurred. I was able to successfully follow the instructions to complete it.
-
-1.
-2.
-3.
