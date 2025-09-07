@@ -1,6 +1,6 @@
 This page is dedicated to Lab 1-1 Network Connectivity Testing.
 
-In this lab, I had to use various commands in PowerShell to find data related to my VM and DNS records of sites.
+In this lab, I had to use various commands in PowerShell to find data related to my VM and DNS information of sites.
 
 * ipconfig /all is the way to get the IP address, Subnet Mask, Default Gateway, physical Address, and DNS servers of your Windows computer
 
