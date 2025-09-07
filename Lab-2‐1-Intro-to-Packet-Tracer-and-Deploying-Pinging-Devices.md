@@ -2,7 +2,17 @@ This page is dedicated to Lab 2-1: Intro to Packet Tracer and Deploying/Pinging 
 
 In this lab, I had to utilize Cisco Packet Tracer in order to complete a given Lab.
 
-* tes
-> test
-* > test
+* To find the 2060 switches, click the folder that says "miscellaneous".
 
+*  
+
+
+
+1. How do you deploy workstations and switches in Packet Tracer?
+* answer
+
+2. How do connect these devices with cables?
+* answer
+
+3. How do you access the command-line terminal on a Packet Tracer PC?
+* answer
