@@ -5,4 +5,4 @@ This page is dedicated to Lab 1-1 Network Connectivity Testing.
 *  Pings are used to test connectivity
 
 * yes 
-* * yes
+ * yes
