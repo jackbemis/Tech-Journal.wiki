@@ -23,9 +23,9 @@ I encountered no issues or problems during the completion of this lab.
 ***
 
 2. How to connect these devices with cables?
-* Get the correct cable (straight-through for pc to switch, crossover for switch to switch). click the device and look for Ethernet ( start from the first option). Plug in the cable and connect the other device. Finally, wait for the results.
+* Get the correct cable (straight-through for pc to switch, crossover for switch to switch). Click the device and look for Ethernet ( start from the first option). Plug in the cable and connect the other device. Finally, wait for the results.
 
 ***
 
 3. How do you access the command-line terminal on a Packet Tracer PC?
-* answer
+* Right-click the chosen device and click "interface". Finally, click the command line icon and do business.
