@@ -7,5 +7,6 @@ This page is dedicated to Lab 1-1 Network Connectivity Testing.
 * Tracert is Windows command line, Traceroute is Linux terminal.
 
 * Use nslookup to to query the DNS.
+
 **  make suew
 
