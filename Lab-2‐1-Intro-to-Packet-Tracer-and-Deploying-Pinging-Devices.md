@@ -11,8 +11,12 @@ In this lab, I had to utilize Cisco Packet Tracer in order to complete a given L
 1. How do you deploy workstations and switches in Packet Tracer?
 * answer
 
+***
+
 2. How do connect these devices with cables?
 * answer
+
+***
 
 3. How do you access the command-line terminal on a Packet Tracer PC?
 * answer
