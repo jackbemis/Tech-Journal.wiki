@@ -1,3 +1,5 @@
 [installing a virtual machine](https://github.com/jackbemis/Tech-Journal/wiki/Installing-a-virtual-machine)
 
 [Lab 1-1 Network connectivity testing](https://github.com/jackbemis/Tech-Journal/wiki/Lab-1%E2%80%901-Network-Connectivity-Testing)
+
+[Lab 2-1 Intro to Packet Tracer and Deploying/Pinging Devices](https://github.com/jackbemis/Tech-Journal/wiki/Lab-2%E2%80%901-Intro-to-Packet-Tracer-and-Deploying-Pinging-Devices)
