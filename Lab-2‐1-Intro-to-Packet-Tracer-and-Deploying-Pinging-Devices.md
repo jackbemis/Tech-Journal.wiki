@@ -23,7 +23,7 @@ I encountered no issues or problems during the completion of this lab.
 ***
 
 2. How to connect these devices with cables?
-* answer
+* Get the correct cable (straight-through for pc to switch, crossover for switch to switch). click the device and look for Ethernet ( start from the first option). Plug in the cable and connect the other device. Finally, wait for the results.
 
 ***
 
