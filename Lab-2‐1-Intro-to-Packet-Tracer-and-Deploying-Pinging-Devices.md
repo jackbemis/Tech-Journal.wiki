@@ -8,6 +8,12 @@ In this lab, I had to utilize Cisco Packet Tracer in order to complete a given L
 
 * Connections are found in the lightning bold icon. Straight through is solid, cross-over is dotted.
 
+* When devices are connected, it might take a little bit to register
+
+* To get to the command line of a device, click the device you want to enter and press the desktop tab.
+
+* When you're in the interface, press "Command prompt".
+
 
 ***
 
