@@ -7,7 +7,7 @@ In this lab, I had to utilize Cisco Packet Tracer in order to complete a given L
 *  To find computers, click on the monitor and tower icon titled "end devices" and find the desired device.
 
 
-
+***
 
 1. How do you deploy workstations and switches in Packet Tracer?
 * answer
