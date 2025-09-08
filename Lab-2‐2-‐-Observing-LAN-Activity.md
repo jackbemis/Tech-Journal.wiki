@@ -2,8 +2,14 @@ This page is dedicated to Lab 2-2 - Observing LAN activity.
 
 In this lab, I had to inspect captured packets from Wireshark and understand the information needed for the assignment.
 
+*  To get Wireshark to capture packets, double-click the interface you want to capture.
 
-***
+*  Ping the desired network device or website and press the red square to stop packet capturing.
+
+* Find IMCP packets through the search bar
+
+
+
 
 What is a MAC address, and what are its components?
 
