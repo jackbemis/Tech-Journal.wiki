@@ -8,7 +8,8 @@ In this lab, I had to inspect captured packets from Wireshark and understand the
 
 * Find IMCP packets through the search bar.
 
-I encountered no problems or issues during my time on this lab.
+I encountered no problems or issues during my time in this lab.
+
 
 
 
