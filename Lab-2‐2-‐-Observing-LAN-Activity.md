@@ -15,7 +15,6 @@ I encountered no problems or issues during my time in this lab.
 
 ***
 
-
 What is a MAC address, and what are its components?
 
 ***
@@ -23,7 +22,6 @@ What is a MAC address, and what are its components?
 How to get a MAC address?
 
 ***
-
 What is Wireshark and how to use it? 
 
 ***
