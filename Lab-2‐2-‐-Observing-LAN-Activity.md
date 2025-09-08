@@ -25,10 +25,16 @@ What is a MAC address, and what are its components?
 
 How to get a MAC address?
 
-***
+* For Windows, Type ipconfig /all to find the MAC address. Look for the physical address, and then you will find the MAC address.
+*** 
+
 What is Wireshark and how to use it? 
+
+* Wireshark is a software used for capturing network traffic. To get it to work, press the desired interface that you want to capture, then press the red box when you want to stop capturing. Then you can click individual sections, which will tell you the protocol used and more information.
 
 ***
 
 How to find a protocol in Wireshark?
+
+* Protocols are found near the top, along with sections such as Source, Destination, time, info, etc.
 
