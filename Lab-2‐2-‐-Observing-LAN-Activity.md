@@ -11,7 +11,7 @@ In this lab, I had to inspect captured packets from Wireshark and understand the
 I encountered no problems or issues during my time in this lab.
 
 
-
+***
 
 
 What is a MAC address, and what are its components?
