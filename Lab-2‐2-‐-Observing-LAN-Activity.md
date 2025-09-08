@@ -6,7 +6,9 @@ In this lab, I had to inspect captured packets from Wireshark and understand the
 
 *  Ping the desired network device or website and press the red square to stop packet capturing.
 
-* Find IMCP packets through the search bar
+* Find IMCP packets through the search bar.
+
+I encountered no problems or issues during my time on this lab.
 
 
 
