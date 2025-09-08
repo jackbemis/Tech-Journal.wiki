@@ -36,5 +36,5 @@ What is Wireshark and how to use it?
 
 How to find a protocol in Wireshark?
 
-* Protocols are found near the top, along with sections such as Source, Destination, time, info, etc.
+* Protocols are found near the top of the software, just under the search bar, along with sections such as Source, Destination, time, info, etc.
 
