@@ -16,7 +16,7 @@ I encountered no problems or issues during my time in this lab.
 ***
 What is a MAC address, and what are its components?
 
-* A MAC address ( Medium Access Control) is an identifier for the NIC of a device. The first half of the address is called the Organizationally Unique Identifier. The OUI identifies the vendor of the product
+* A MAC address ( Medium Access Control) is an identifier for the NIC of a device. The first half of the address is called the Organizationally Unique Identifier. The OUI identifies the vendor of the product.
 
 * The second half is called the Network Interface Controller. This represents the device.
 
