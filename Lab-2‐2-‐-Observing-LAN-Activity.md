@@ -1,5 +1,7 @@
 This page is dedicated to Lab 2-2 - Observing LAN activity.
 
+In this lab, I had to inspect captured packets from Wireshark and understand the information needed for the assigment.
+* 
 
 ***
 
