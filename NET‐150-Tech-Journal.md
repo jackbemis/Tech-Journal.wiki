@@ -5,3 +5,5 @@
 [Lab 2-1 Intro to Packet Tracer and Deploying/Pinging Devices](https://github.com/jackbemis/Tech-Journal/wiki/Lab-2%E2%80%901-Intro-to-Packet-Tracer-and-Deploying-Pinging-Devices)
 
 [Lab 2-2 Observing LAN Activity](https://github.com/jackbemis/Tech-Journal/wiki/Lab-2%E2%80%902-%E2%80%90-Observing-LAN-Activity)
+
+[Lab 3-1 ARP Observation](https://github.com/jackbemis/Tech-Journal/wiki/Lab-3%E2%80%901-ARP-Observation)
