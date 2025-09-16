@@ -1,1 +1,1 @@
-.
+In this lab, I had to explore ARP packets in Wireshark as well as search for MAC addresses from source and destination hosts.
