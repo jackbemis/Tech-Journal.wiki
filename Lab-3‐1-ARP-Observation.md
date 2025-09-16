@@ -9,4 +9,7 @@ In this lab, I had to use Wireshark to capture and analyze ARP packets.
 * Type arp in the display filter to only show ARP packets.
 
 
+***
+
+
 I think that one of the problems I had was trying to find the correct packets, especially with the hundreds of packets being captured.
