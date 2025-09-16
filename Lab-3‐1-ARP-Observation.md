@@ -8,6 +8,8 @@ In this lab, I had to use Wireshark to capture and analyze ARP packets.
 
 * Type arp in the display filter to only show ARP packets.
 
+* "IP neigh show" is the command used to dump the ARP cache on Linux
+
 
 ***
 
