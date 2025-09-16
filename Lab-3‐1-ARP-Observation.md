@@ -10,7 +10,7 @@ In this lab, I had to use Wireshark to capture and analyze ARP packets.
 
 * "IP neigh show" is the command used to dump the ARP cache on Linux
 
-* When you ping a device not on your ARP cache, a broadcast is sent to find the device that matches the IP address. The reply from that device will give the original host a MAC address to be put into the ARP table.
+* When you ping a device not on your ARP cache, a broadcast is sent to find the device that matches the IP address. The reply from that device will give the original host a MAC address to be put into the ARP cache.
 
 
 ***
