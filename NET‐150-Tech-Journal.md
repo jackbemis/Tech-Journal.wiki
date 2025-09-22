@@ -11,3 +11,5 @@
 [Lab 3-2 Exploring Broadcast Domains](https://github.com/jackbemis/Tech-Journal/wiki/Lab-3%E2%80%902-%E2%80%90-Exploring-Broadcast-Domains)
 
 [Lab 4-1 Observing ARP in Packet Tracer](https://github.com/jackbemis/Tech-Journal/wiki/Lab-4%E2%80%901-Observing-ARP-in-Packet-Tracer)
+
+[Lab 4-2 Simple Routing Lab](https://github.com/jackbemis/Tech-Journal/wiki/Lab-4%E2%80%902-Simple-Routing-Lab)
