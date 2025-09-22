@@ -22,3 +22,4 @@ PCs on the same network must share the same network ID in their IP addresses whi
 
 ***
 
+The MAC address table shows the MAC addresses and ports assigned to devices.
