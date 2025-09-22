@@ -19,3 +19,8 @@ The subnet mask identifies which parts of the IP address belong to the Host or t
 Define the default gateway
 
 The default gateway is the router for the network. This device lets traffic move outside the network.
+
+***
+Why does the Destination MAC of the packet arriving at the switch match the Source MAC of the packet leaving the switch?
+
+They match because they are the same device. The packet has to arrive at the switch (destination). The packet then leaves the switch(source) and moves back to the device that originally pinged.
