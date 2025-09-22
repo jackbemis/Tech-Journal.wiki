@@ -1,1 +1,16 @@
-.
+In this lab, I had to build a network and observe what goes on.
+
+* When managing the router, ensure that the router interfaces are on so devices can connect to the router.
+
+* HTTPS and HTTP filters can be found in the "misc" tab in the simulation filters.
+
+* Ensure that you are using a laptop that has an Ethernet port and is not wireless only. I accidentally chose a wireless laptop, which caused an issue with connections.
+
+* To capture HTTP packets, click on a computer/laptop or device that has access to a web browser. Then, press simulate to make sure you are capturing packets. Then search for something in the search bar. Finally, look for captured HTTP packets when the simulation shows them in the feed.
+
+
+
+
+
+
+
