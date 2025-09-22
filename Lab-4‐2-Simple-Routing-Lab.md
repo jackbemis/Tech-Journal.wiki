@@ -7,6 +7,8 @@ In this lab, I had to monitor packets as they crossed through a router as well a
 
 * Filters can be added to ensure that you get the packets that you want to inspect. For example, if you want to capture packets related to pings, uncheck everything except ICMP.
 
+* You can also fast-forward or rewind the simulation to pass time or to pinpoint the exact result you want.
+
 
 ***
 What is a subnet mask?
