@@ -1,4 +1,4 @@
-In this lab, I had to monitor ARP packets within Cisco Packet Tracer.
+In this lab, I had to observe ARP packets within Cisco Packet Tracer to understand the relationship between ARP and Ethernet.
 
 * To edit the default gateway on a computer, click the computer, click the config tab, and go to settings.
 
