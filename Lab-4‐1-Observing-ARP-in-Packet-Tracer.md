@@ -18,7 +18,7 @@ In this lab, I had to monitor ARP packets within Cisco Packet Tracer.
 ***
 What does it mean for PCs to be "on the same network"?
 
-PCs on the same network must share the same network ID in their IP addresses while having unique host IDs.
+For PCs to be on the same network, they must share the same network ID in their IP addresses while having unique host IDs. For instance, 192.168.1.34 would be on the same network as 192.168.1.36. The 192.168.1 portion of the network address would be the Network ID.
 
 ***
 
