@@ -8,7 +8,13 @@ In this lab, I had to build a network and observe what goes on.
 
 * To capture HTTP packets, click on a computer/laptop or device that has access to a web browser. Then, press simulate to make sure you are capturing packets. Then search for something in the search bar. Finally, look for captured HTTP packets when the simulation shows them in the feed.
 
+
+***
+Cisco Packet Tracer tips
+
 * Fast-forward to get results quicker, rewind to find the exact time a packet was captured.
+
+* You can look at each physical module of a device. It will give you information about the module selected.
 
 
 
