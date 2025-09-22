@@ -1,8 +1,19 @@
 In this lab, I had to monitor packets as they crossed through a router as well as configure a routed network.
 
 
-***
-Define a default gateway? 
+* Simulation modes simulate packets being forwarded between network and host devices. These packets can be inspected to see what is inside of them
 
+* Press the simulation mode button to start the network simulation.
+
+* Filters can be added to ensure that you get the packets that you want to inspect. For example, if you want to capture packets related to pings, uncheck everything except ICMP.
+
+
+***
+What is a subnet mask?
+
+The subnet mask identifies which parts of the IP address belong to the Host or the network. It separates the Host and Network IDs of the address.
+
+***
+Define the default gateway
 
 The default gateway is the router for the network. This device lets traffic move outside the network.
