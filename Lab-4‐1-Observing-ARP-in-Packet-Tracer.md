@@ -8,3 +8,14 @@ In this lab, I had to monitor ARP packets within Cisco Packet Tracer.
 
 * To show MAC address tables listed on the switch, type "mac-address-table"
 
+
+***
+
+
+* I didn't encounter any issues during this lab; everything went smoothly
+
+
+***
+What does it mean for PCs to be "on the same network"?
+
+PCs on the same network must share the same network ID in their IP addresses while having unique host IDs.
