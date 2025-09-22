@@ -8,6 +8,8 @@ In this lab, I had to build a network and observe what goes on.
 
 * To capture HTTP packets, click on a computer/laptop or device that has access to a web browser. Then, press simulate to make sure you are capturing packets. Then search for something in the search bar. Finally, look for captured HTTP packets when the simulation shows them in the feed.
 
+* To save router configs, go to the config tab in a router. Press the save NVRAM button. Then go to the physical tab and press the power off button. then, power on the router and wait until the interface IPs are shown. (You might have to press the fast-forward button to speed this up).
+
 
 ***
 Cisco Packet Tracer tips
