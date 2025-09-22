@@ -7,3 +7,4 @@ In this lab, I had to monitor ARP packets within Cisco Packet Tracer.
 * In terms of switch commands, make sure to type "enable" at the start to enter root mode. It should look like this: Switch# 
 
 * To show MAC address tables listed on the switch, type "mac-address-table"
+
