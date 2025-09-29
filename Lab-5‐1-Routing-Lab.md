@@ -12,11 +12,11 @@ In this lab, I had to configure a network and then monitor packets as they trave
 
 * Sniffers capture packets for monitoring. They contain information about life
 
-* Routers are connected to PCs via cross-over; however, they are connected to switches via straight through.
-* Switches are connected to PCs via straight through.
+* Routers are connected to PCs via cross-over; however, they are connected to switches via straight-through.
+* Switches are connected to PCs via a straight-through cable.
 
 
 ***
-Sniffer installation.
+Sniffer installation. - Sniffers are found in the end devices tab. They are connected to routers through a straight-through cable. The GUI shows Boxes for ports 0 and 1. Port 0 is used for outgoing traffic, and port 1 is for incoming traffic. Filters can be applied to acquire specific packets.
 
 
