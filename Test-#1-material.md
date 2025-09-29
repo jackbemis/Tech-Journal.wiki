@@ -38,8 +38,9 @@ MAC address format
 * The last 24 digits are the host ID.
 
 ***
+MAC address role
 
-
+MAC address identifies the device on the local network.
 
 
 
