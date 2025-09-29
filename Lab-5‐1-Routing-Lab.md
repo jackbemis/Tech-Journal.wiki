@@ -1,1 +1,1 @@
-s
+In this lab, I had to configure a network and then monitor packets as they travelled throughout said network.
