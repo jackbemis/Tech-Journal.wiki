@@ -15,3 +15,5 @@
 [Lab 4-2 Simple Routing Lab](https://github.com/jackbemis/Tech-Journal/wiki/Lab-4%E2%80%902-Simple-Routing-Lab)
 
 [Lab 4-3 Simple 2-Network Packet Tracer Lab](https://github.com/jackbemis/Tech-Journal/wiki/Lab-4%E2%80%903-Simple-2%E2%80%90Network-Packet-Tracer-Lab)
+
+[Lab 5- 1 Routing Lab](https://github.com/jackbemis/Tech-Journal/wiki/_new)
