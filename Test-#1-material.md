@@ -38,9 +38,38 @@ MAC address format
 * The last 24 digits are the host ID.
 
 ***
-MAC address role
+MAC address roles
 
-MAC address identifies the device on the local network.
+A MAC address identifies the device on the local network.
+
+The MAC address operates at layer 2
+
+When the devices send packets, they contain the MAC address of the recipient so that the device can find the correct device.
+
+***
+Hubs and Switches
+
+Hubs broadcast data to every device connected to it. 
+
+Switches forward data to the intended device and that device alone.
+
+***
+The use of ARP (Address Resolution Protocol)
+
+Matches IP addresses to MAC addresses (layer 3 to layer 2)
+
+***
+
+ARP has a cache that holds MAC addresses that are assigned to IP addresses. When a device sends a packet to another machine, the ARP cache is checked to find the device that the Packet is going to. In the case of a device not being in the cache, an ARP packet is broadcast to all devices that find out who belongs to the intended IP address. Once the packet finds the correct device, a reply packet is sent from the device back to the original device. This packet contains the MAC address associated with the recipient, and the ARP cache will then input this data into the cache. Now the device won't need to search for who the intended device is; the cache will already have that information ready.
+
+***
+Router/Default gateway
+
+The Router routes traffic to places outside the local network. It also manages data between the local network.
+
+
+
+
 
 
 
