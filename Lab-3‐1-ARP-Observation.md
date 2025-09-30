@@ -27,3 +27,8 @@ ARP is used to match IP addresses to their MAC address
 ***
 
 ARP packets will be broadcast to the network to find the intended target. The MAC address will be sent back and put into the cache.
+
+
+***
+
+ARP -D needs to be used in the Administrative mode, otherwise you won't get permission.
