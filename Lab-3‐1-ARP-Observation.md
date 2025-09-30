@@ -31,4 +31,4 @@ ARP packets will be broadcast to the network to find the intended target. The MA
 
 ***
 
-ARP -D needs to be used in the Administrative mode, otherwise you won't get permission.
+arp -d needs to be used in the Administrative mode, otherwise you won't get permission.
