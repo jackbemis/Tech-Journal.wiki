@@ -67,7 +67,10 @@ Router/Default gateway
 
 The Router routes traffic to places outside the local network. It also manages data between the local network.
 
+***
+ARP and the default gateway
 
+The ARP cache does not store any information from outside the network. If an ARP request is sent outside the network, then the reply will contain the MAC address of the default gateway.
 
 
 
