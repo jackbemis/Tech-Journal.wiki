@@ -14,3 +14,7 @@ One issue I had was that the packet reply when I tried to ping the default gatew
 
 ***
 In the case of an ARP packet sent outside the network, the ARP packet will return with the MAC address of the default gateway, as the ARP cache does not store anything outside the network.
+
+***
+
+Specific traffic can be difficult to spot when capturing very fast; using a filter or rewinding can help you get to the exact point where the packet was captured.
