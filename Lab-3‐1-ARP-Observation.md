@@ -22,3 +22,8 @@ I think that one of the problems I had was trying to find the correct packets, e
 ***
 
 ARP is used to match IP addresses to their MAC address
+
+
+***
+
+ARP packets will be broadcast to the network to find the intended target. The MAC address will be sent back and put into the cache.
