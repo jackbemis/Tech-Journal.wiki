@@ -6,5 +6,5 @@ In this Lab, I had to create and connect networks to make sure that PDUs could b
 
 * The Serial DCE port needs to have an address in the configuration.
 
-* Add the network address to the RIP configuration 
+* Add the network address to the RIP configuration to advertise routes.
 
