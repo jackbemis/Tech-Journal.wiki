@@ -17,3 +17,8 @@ In this Lab, I had to work with classful subnetting while trying to make sure th
 * a /27 mask is 255.255.255.224
 
 
+***
+The main difficulties in this lab were due to user error. Simple mistakes like accidentally forgetting steps. troubleshooting this lab wasn't that difficult, I mostly just retried steps to fix the issue.
+
+
+
