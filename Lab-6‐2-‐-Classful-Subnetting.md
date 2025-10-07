@@ -1,4 +1,4 @@
-In this Lab, I had to create and connect networks to make sure that PDUs could be sent between devices.
+In this Lab, I had to work with classful subnetting while trying to make sure that PDUs could be sent between devices.
 
 * I had to connect to the network using a Serial DCE. 
 
@@ -13,5 +13,7 @@ In this Lab, I had to create and connect networks to make sure that PDUs could b
 * To get a PDU, press the mail icon and then click the two devices you want communication between. 
 
 * I used a /27 mask, which gave me 32 usable network addresses.
+
+* a /27 mask is 255.255.255.224
 
 
