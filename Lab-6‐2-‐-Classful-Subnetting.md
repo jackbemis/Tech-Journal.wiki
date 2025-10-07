@@ -23,6 +23,8 @@ The main difficulties in this lab were due to user error. Simple mistakes like a
 ***
 Using a simple PDU is a lot more efficient than going into the command line and pinging the system you want to communicate with.
 
+***
+I didn't know you could also configure IP settings in the desktop tab; I assumed you could only do it in the config tab.
 
 
 
