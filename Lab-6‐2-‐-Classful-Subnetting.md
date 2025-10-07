@@ -8,3 +8,8 @@ In this Lab, I had to create and connect networks to make sure that PDUs could b
 
 * Add the network address to the RIP configuration to advertise routes.
 
+* The little envelope ICON at the top is for PDUs
+
+* To get a PDU, press the mail icon and then click the two devices you want commucation between. 
+
+
