@@ -12,6 +12,6 @@ In this Lab, I had to create and connect networks to make sure that PDUs could b
 
 * To get a PDU, press the mail icon and then click the two devices you want communication between. 
 
-
+* I used a /27 mask, which gave me 32 usable network addresses.
 
 
