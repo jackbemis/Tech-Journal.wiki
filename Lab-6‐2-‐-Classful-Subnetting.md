@@ -18,7 +18,13 @@ In this Lab, I had to work with classful subnetting while trying to make sure th
 
 
 ***
-The main difficulties in this lab were due to user error. Simple mistakes like accidentally forgetting steps. troubleshooting this lab wasn't that difficult, I mostly just retried steps to fix the issue.
+The main difficulties in this lab were due to user error. Simple mistakes like accidentally forgetting steps. troubleshooting this lab wasn't that difficult; I mostly just retried steps to fix the issue.
+
+***
+Using a simple PDU is a lot more efficient than going into the command line and pinging the system you want to communicate with.
+
+
+
 
 
 
