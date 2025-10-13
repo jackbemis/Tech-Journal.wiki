@@ -4,6 +4,8 @@ For this lab, I had to use VLSM to aid in designing a subnet scheme. I had to cr
 
 * Find and divide the number of hosts (of a given CIDR) by 256 to find allocated space for the subnet.
 
+* Each host uses their own subnet mask instead of the same one
+
 
 
 
