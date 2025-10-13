@@ -4,8 +4,12 @@ For this lab, I had to use VLSM to aid in designing a subnet scheme. I had to cr
 
 * Find and divide the number of hosts (of a given CIDR) by 256 to find allocated space for the subnet.
 
-<img width="667" height="368" alt="image" src="https://github.com/user-attachments/assets/64a128e3-d7b0-4e24-9f46-c4fe5c58792a" />
 
+
+
+***
+This is an example of a classless subnet chart
+<img width="667" height="368" alt="image" src="https://github.com/user-attachments/assets/64a128e3-d7b0-4e24-9f46-c4fe5c58792a" />
 
 
 
