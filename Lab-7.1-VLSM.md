@@ -6,6 +6,10 @@ For this lab, I had to use VLSM to aid in designing a subnet scheme. I had to cr
 
 * Each host uses their own subnet mask instead of the same one
 
+* Classless subnetting is better and more efficient than classful.
+
+* The routers need their own subnet to communicate with eachother.
+
 
 
 
