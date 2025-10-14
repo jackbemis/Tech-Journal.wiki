@@ -13,7 +13,7 @@ OSI MODEL
 
 3 Network Layer - Routers work at this layer, IP addresses and routing packets across other networks occur here.
 
-2 Data Link layer - Switches operate at this layer, data is organized into frames, and data transfer between network devices occurs at this layer. MAC addresses are also here.
+2 Data Link layer - Switches operate at this layer, data is organized into frames, and data transfer between network devices occurs at this layer. MAC addresses are also here. Also broadcast stuff
 
 1 Physical layer - Physical devices, transmission of raw bits occurs in this layer.
 
