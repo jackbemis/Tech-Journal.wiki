@@ -141,6 +141,3 @@ Subnet mask | CIDR prefix | total IP addresses | usable IP Addresses (IPs for ne
 
 
 ***
-Routing
-
-* 
