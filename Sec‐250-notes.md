@@ -6,7 +6,7 @@ Discretionary Access Control -
 
 Attribute-based access control - 
 
-Role-based - Access control
+Role-based  Access Control - Assigning access rights based on defined roles in an organization, these roles have their own permissions, which users will get when they are assigned to that role.  This is good for organizations with clear hierarchies and job functions; it is also good at reducing complexity in managing permissions. If a user switches roles, they will easily have the proper access controls.
 ***
 
 CIA Triad and definitions
