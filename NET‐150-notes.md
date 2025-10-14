@@ -29,7 +29,8 @@ Ring - Devices are attached in a ring-like pattern, and data will pass through e
 Mesh - Every device is connected to every other device through multiple cables. There is no central forwarding device.
 
 ***
-MAC address format
+MAC address format (aka physical address)
+00:1A:2B:3C:4D:5E
 
 * They use hexadecimals
 
