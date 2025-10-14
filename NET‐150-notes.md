@@ -140,9 +140,7 @@ Subnet mask | CIDR prefix | total IP addresses | usable IP Addresses (IPs for ne
 255.255.248.0 | /21 | 2048 | 2046
 
 
+***
+Routing
 
-
-
-
-
-
+* 
