@@ -18,7 +18,13 @@ Integrity - The data has not been changed and is the same
 Availability - Data can be accessed when needed with no delay
 
 
+***
+
 Symmetric and Asymmetric encryption
+
+Symmetric - Message is encrypted using a key. The same key is used to decrypt the message. This makes it a lot quicker and is efficient for large amounts. can be used in VPNS, file encryption, and data storage. Only ensures confidentiality. less secure than asymmetric. Very simple to implement compared to asymmetric.
+
+Asymmetric key encryption - One key is used to encrypt(public), and a different key is used to decrypt(private). This is more secure, the private key does not need to be shared (less exposure). Algorithms (RSA, ECC, Diffie-Hellman, etc.) This is slower but more secure. Ensures Confidentiality and authenticity.
 
 
 Encryption algorithms & Ciphers (RSA, AES, DES, Diffie-Hellman, Caesar Cipher)
