@@ -82,6 +82,12 @@ The role of subnet masks is to identify which part of the IPv4 address belongs t
 ***
 Simple subnet
 
+Reserved IP addresses
+10.0.0.0 - 10.255.255.255 | Class A
+172.16.0.0 - 172.16.255.255 | Class B
+192.168.1.0 - 192.167.1.255 | Class C
+224.0.0.0 - 239.255.255.255 | Class D
+
 255.0.0.0 - Class A
 255.255.0.0 - Class B
 255.255.255.0 - Class C
@@ -94,17 +100,11 @@ Example 192.168.1.0 is the network ID
 ***
 Correct subnet with CIDR
 
-
-<!--StartFragment-->
-
-
-
 Subnet mask | CIDR prefix | total IP addresses | usable IP Addresses (IPs for network and broadcast removed)
 
 255.255.255.255 | /32 | 1 | 1
 
 255.255.255.254 | /31 | 2 | 2
-
 
 255.255.255.252 | /30 | 4 | 2
 
