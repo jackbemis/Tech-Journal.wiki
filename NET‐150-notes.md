@@ -32,6 +32,7 @@ Mesh - Every device is connected to every other device through multiple cables. 
 MAC address format (aka physical address)
 00:1A:2B:3C:4D:5E
 
+* 0-9 and A-F
 * They use hexadecimals
 
 * The first 24 digits are the network ID
