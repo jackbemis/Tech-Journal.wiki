@@ -72,6 +72,24 @@ ARP and the default gateway
 
 The ARP cache does not store any information from outside the network. If an ARP request is sent outside the network, then the reply will contain the MAC address of the default gateway.
 
+***
+Subnet mask role
+
+The role of subnet masks is to identify which part of the IPv4 address belongs to the network or host.
+
+***
+Simple subnet
+
+255.0.0.0 - Class A
+255.255.0.0 - Class B
+255.255.255.0 - Class C
+255.255.255.255 - Class D
+
+Example 192.168.1.0 is the network ID
+192.168.1.1-254 can be assigned to hosts
+192.168.1.255 is the broadcast.
+
+
 
 
 
