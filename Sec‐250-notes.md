@@ -27,7 +27,22 @@ Symmetric - Message is encrypted using a key. The same key is used to decrypt th
 Asymmetric key encryption - One key is used to encrypt(public), and a different key is used to decrypt(private). This is more secure, the private key does not need to be shared (less exposure). Algorithms (RSA, ECC, Diffie-Hellman, etc.) This is slower but more secure. Ensures Confidentiality and authenticity.
 
 
+***
 Encryption algorithms & Ciphers (RSA, AES, DES, Diffie-Hellman, Caesar Cipher)
+
+
+RSA - An asymmetric algorithm. This one is based on the factors of a large composite number are difficult to determine when the integers are prime.
+
+AES - A Symmetric algorithm. used by the USA government. uses 3 128-bit block ciphers. Key sizes are unlimited, by block size is limited to 2556 bits.
+
+DES - symmetric algorithm. Encrypts 64-bit blocks using a 56-bit key. It is insecure due to the key size being small.
+
+triple-DES - Symmetric algorithm key length of 168 bits with three 56-bit DES keys. It is replaced by AES cause it sucks.
+
+Diffie-Hellman - asymmetric algorithm, public numbers are given, they also get private keys, and they compute public values. and shared secrets. they exchange public numbers.
+
+Caesar Cipher - symmetric, a letter is replaced by another letter a certain number of positions further in the alphabet.
+
 
 
 Hashing
