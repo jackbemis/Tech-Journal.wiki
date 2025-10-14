@@ -4,7 +4,7 @@ Mandatory access control  - A central authority manages access rights and is bas
 
 Discretionary Access Control - The owner of a resource accesses and decides the permissions users have. Access rights are accessed through access lists. This is used in environments where owners of the data need to retain control over resources. They customize permissions based on needs or relationships. However, human error could occur.
 
-Attribute-based access control - 
+Attribute-based access control - access rights are determined by user, resources, and environmental attributes rather than only roles. (more stuff involved rather than just roles). This is good for decision making, this provides access based on user identity, time of access, and resource sensitvity. This is good for organizations with complex access needs. This is very detailed. The issue is that these policies can be challenging and tedious to implement.
 
 Role-based  Access Control - Assigning access rights based on defined roles in an organization, these roles have their own permissions, which users will get when they are assigned to that role.  This is good for organizations with clear hierarchies and job functions; it is also good at reducing complexity in managing permissions. If a user switches roles, they will easily have the proper access controls.
 ***
