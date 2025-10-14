@@ -1,3 +1,4 @@
+[NET-150 notes](https://github.com/jackbemis/Tech-Journal/wiki/NET%E2%80%90150-notes)
 [installing a virtual machine](https://github.com/jackbemis/Tech-Journal/wiki/Installing-a-virtual-machine)
 
 [Lab 1-1 Network connectivity testing](https://github.com/jackbemis/Tech-Journal/wiki/Lab-1%E2%80%901-Network-Connectivity-Testing)
