@@ -11,6 +11,12 @@ Role-based  Access Control - Assigning access rights based on defined roles in a
 
 CIA Triad and definitions
 
+Confidentiality - Data is protected from being seen/accessed
+
+Integrity - The data has not been changed and is the same
+
+Availability - Data can be accessed when needed with no delay
+
 
 Symmetric and Asymmetric encryption
 
