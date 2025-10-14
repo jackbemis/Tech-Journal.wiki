@@ -2,7 +2,7 @@ Access control type definitions and their use cases
 
 Mandatory access control  - A central authority manages access rights and is based on predefined policies. This is common with high security areas (military and governments); however, it can be inflexible when dynamic environment changes are in play.
 
-Discretionary Access Control -
+Discretionary Access Control - The owner of a resource accesses and decides the permissions users have. Access rights are accessed through access lists. This is used in environments where owners of the data need to retain control over resources. They customize permissions based on needs or relationships. However, human error could occur.
 
 Attribute-based access control - 
 
