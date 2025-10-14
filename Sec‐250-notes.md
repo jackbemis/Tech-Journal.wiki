@@ -43,8 +43,16 @@ Diffie-Hellman - asymmetric algorithm, public numbers are given, they also get p
 
 Caesar Cipher - symmetric, a letter is replaced by another letter a certain number of positions further in the alphabet.
 
+vigenère cipher - symmetric,. a table of alphabets written out 26 times is show in different rows. a code is given to help teh user encrypt/decyrpt.
+
+railfence - symmetric rearrange plaintainx in a wave pattern with a certain number of rows. 
 
 
+C     R       S 
+   
+Y  E  C   T 
+  
+ B      A
 Hashing
 
 
