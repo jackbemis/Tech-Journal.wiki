@@ -33,6 +33,7 @@ MAC address format (aka physical address)
 00:1A:2B:3C:4D:5E
 
 * 0-9 and A-F
+
 * They use hexadecimals
 
 * The first 24 digits are the network ID
@@ -83,18 +84,30 @@ The role of subnet masks is to identify which part of the IPv4 address belongs t
 Simple subnet
 
 Reserved IP addresses
+
 10.0.0.0 - 10.255.255.255 | Class A
+
 172.16.0.0 - 172.16.255.255 | Class B
+
 192.168.1.0 - 192.167.1.255 | Class C
+
 224.0.0.0 - 239.255.255.255 | Class D
 
+
 255.0.0.0 - Class A
+
 255.255.0.0 - Class B
+
 255.255.255.0 - Class C
+
 255.255.255.255 - Class D
 
-Example 192.168.1.0 is the network ID
+Example 
+
+192.168.1.0 is the network ID
+
 192.168.1.1-254 can be assigned to hosts
+
 192.168.1.255 is the broadcast.
 
 ***
