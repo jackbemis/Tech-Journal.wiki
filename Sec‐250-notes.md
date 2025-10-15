@@ -104,7 +104,7 @@ txtSQL = "SELECT * FROM Users WHERE UserId = " + txtUserId;
 
 XSS - scripts are injected into a trusted website. This web application sends malicious code (possibly through a browser-side script) to the end user. When a user inputs information into a web app, the XSS could gain an attack vector.
 
-reflected - non-persistence, a malicious script is sent in a link is reflected back to the user's browsers, which might require the user to click it. (requirers user errors)
+reflected - non-persistence, a malicious script is sent in a link is reflected back to the user's browsers, which might require the user to click it. (requires user errors)
 
 stored - persistent, the script is saved on the web server/database and can be executed by any user. (doesn't need user error since it accesses the database)
 
