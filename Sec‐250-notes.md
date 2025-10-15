@@ -91,7 +91,7 @@ fileless malware- operates in the computer's memory rather than a file.
 Common web app attacks (SQL, XSS, etc.)
 
 
-SQl - injects SQL code into database. SQL queries can execute commands like data retrieval and removal.
+SQl - injects SQL code into database. SQL queries can execute commands like data retrieval and removal. Data can be altered and accessed. private data can be exposed. PLP could help with lowering the risk and damage this attack can do.
 
 (example)
 
