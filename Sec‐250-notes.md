@@ -87,7 +87,24 @@ scareware- triggers fake security alerts to trick users into buying software
 
 fileless malware- operates in the computer's memory rather than a file.
 
+
 Common web app attacks (SQL, XSS, etc.)
+
+
+SQl - injects SQL code into database. SQL queries can execute commands like data retrieval and removal.
+
+(example)
+
+txtUserId = getRequestString("UserId");
+
+txtSQL = "SELECT * FROM Users WHERE UserId = " + txtUserId;
+
+
+XSS
+
+command injection
+
+
 
 
 Elements of a web app
