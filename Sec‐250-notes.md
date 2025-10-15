@@ -62,22 +62,30 @@ Hashing
 Hashing turns plaintext into a string of randomized characters (this is a one-way process, you can't reverse a hash). A mathmatical formula is applied to the data, the same input will always produce the same output, the output will be the same size (depending on the formula/algorithm) a slight change to the data will cause a completely different hash to occur. (sha-256 is an example of an algorithm) hashes are also unreadable. They can determine if files are identical or not. (Sha-2 also exists)
 
 
+***
+
+
 Malware types
 
-Botnet
+Botnet - network of compromised computers controlled by a single person for malicious intentions
 
-Worm
+Worm - a self-replicating program that spreads through a network without human intervention
 
-Spyware
+Spyware - secretly monitors and collects information about the user
 
-Rootkit
+Rootkit - hides malicious activity from the system, making it hard to detect and remove
 
-trojan
+Trojan - disguises itself as a legit program to trick users into running it (user error)
 
-steganography
+steganography - concealing messages/information within a non-secret file.
 
-ransomware
+viruses - malicious code that attaches to legitimate files and spreads when the host file executes
 
+backdoor - a method to get into a system. it is usually built by attackers to get another way onto the system.
+
+scareware- triggers fake security alerts to trick users into buying software
+
+fileless malware- operates in the computer's memory rather than a file.
 
 Common web app attacks (SQL, XSS, etc.)
 
