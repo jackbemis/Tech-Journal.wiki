@@ -163,14 +163,28 @@ example
 ***
 
 
-Certificate Authorities - this is an organization that acts to validate the identities of entities (websites, email addresses, companies, or people).
+Certificate Authorities - this is an organization that acts to validate the identities of entities (websites, email addresses, companies, or people). it issue digital certificates these entities. It verifies the business/website, and it builds trust. it ensures that sensitive data stays private. (HTTPS verifies that the site is certified).  An SSL certificate binds details of a web server to cryptographic keys.  Public CA are well-known and trusted organizations that issue certificates for public use. Private CA are set up and managed by individual organizations for internal use within private networks. This allows for control certificate issuance and management for internal servers. 
+
+
+***
 
 
 Cookies
 
+pieces of data sent from a website and stored on your device to remember information about you, login, site preferences and stuff.
+
+Session cookies only exist as long as your web browser/session stays open
+
+Persistent cookies last longer than session cookies; websites create these cookies and assign expiration dates (has to last less than 6 months
+
 
 AAA (Access control framework)
 
+Authorization - user providing information about who they are
+
+Authentication - user can be granted privileges to access certain areas of the system/network
+
+Accounting - Keeps track of user activity while they are logged into a network
 
 Permissions (read, write, modify, execute, full control)
 
