@@ -64,6 +64,20 @@ Hashing turns plaintext into a string of randomized characters (this is a one-wa
 
 Malware types
 
+Botnet
+
+Worm
+
+Spyware
+
+Rootkit
+
+trojan
+
+steganography
+
+ransomware
+
 
 Common web app attacks (SQL, XSS, etc.)
 
