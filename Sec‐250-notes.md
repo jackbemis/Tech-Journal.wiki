@@ -178,6 +178,8 @@ Session cookies only exist as long as your web browser/session stays open
 Persistent cookies last longer than session cookies; websites create these cookies and assign expiration dates (has to last less than 6 months
 
 
+***
+
 AAA (Access control framework)
 
 Authorization - user providing information about who they are
@@ -186,5 +188,17 @@ Authentication - user can be granted privileges to access certain areas of the s
 
 Accounting - Keeps track of user activity while they are logged into a network
 
+
+***
+
 Permissions (read, write, modify, execute, full control)
 
+(chmod on linux)
+
+read - lets the user view the contents of the file
+
+write - make changes to existing files. it can also add files
+
+modify - includes read and write, and can view, navigate, run, add, change, and delete files. can not change permissions or take ownership.
+
+full control - view, navigate, run, add, change, delete, change permissions and take ownership.
