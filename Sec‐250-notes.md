@@ -48,12 +48,18 @@ vigenère cipher - symmetric,. a table of alphabets written out 26 times is show
 railfence - symmetric rearrange plaintainx in a wave pattern with a certain number of rows. 
 
 
-C     R       S 
+C      R           S 
    
-Y  E  C   T 
+Y    E   C      T 
   
- B      A
+  B        A
+
+***
+
+
 Hashing
+
+Hashing turns plaintext into a string of randomized characters (this is a one-way process, you can't reverse a hash). A mathmatical formula is applied to the data, the same input will always produce the same output, the output will be the same size (depending on the formula/algorithm) a slight change to the data will cause a completely different hash to occur. (sha-256 is an example of an algorithm) hashes are also unreadable. They can determine if files are identical or not. (Sha-2 also exists)
 
 
 Malware types
