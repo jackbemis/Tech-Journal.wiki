@@ -128,25 +128,36 @@ $ ./catWrapper Story.txt
 
 Elements of a web app
 
-presentation layer - accessible to users via a web app. this consists of UI processes. the content delivered to the client can be developed using HTML, JavaScript, etc. It overall manages how end-users interact with the web application. (front-end client-side)
+presentation layer - accessible to users via a web app. This consists of UI processes. the content delivered to the client can be developed using HTML, JavaScript, etc. It overall manages how end-users interact with the web application. (front-end client-side)
 
 business layer - This accepts user requests from the browser, processes them, and determines how the data will be accessed.
 
-data persistence - this consists of the database server, it stores relevant data for the applicated. The business layer works with this so the logic knows which database to refer and retrieve data from.
+data persistence - this consists of the database server, which stores relevant data for the applicated. The business layer works with this so the logic knows which database to refer to and retrieve data from.
 
-backend(handles logic, authentication, databse queries, and server communication
+backend(handles logic, authentication, database queries, and server communication
 
-databse stores and retrieves user data
+The database stores and retrieves user data
 
-APIs, connects the web app to external or internial tools/serives
+APIs connect the web app to external or internal tools/services
 
-web servers - processes and recieves requests from the client and sends back responses
+web servers - processes and receives requests from the client and sends back responses
 
 load balancer, distributes traffic to ensure performance
 
-cache- speeds of content delivery by temportaily storing frequently accessed data.
+cache - speeds of content delivery by temporarily storing frequently accessed data.
+
+
+***
 
 Ncat
+
+ncat reads and writes data across network connections using various protocols. it is more modern than netcat, used for port scanning, creating remote shells, redirecting traffic, and testing network services. it also includes features like SSL support and proxy connections. it uses TCP and UDP for communication. IT can be used across networks from other command lines other than the host machine.
+
+example
+
+(nc -lvp 8001) This lets the user communicate on port 8001.
+
+(nc -lvp 8002 bin/bash) This lets the user execute/bin/bash, which allows the attacker to read/write data or the connection. The attacker can edit data within the command line
 
 
 Certificate Authorities
