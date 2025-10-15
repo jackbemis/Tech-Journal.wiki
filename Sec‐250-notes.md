@@ -91,6 +91,8 @@ fileless malware- operates in the computer's memory rather than a file.
 Common web app attacks (SQL, XSS, etc.)
 
 
+***
+
 SQl - injects SQL code into database. SQL queries can execute commands like data retrieval and removal. Data can be altered and accessed. private data can be exposed. PLP could help with lowering the risk and damage this attack can do.
 
 (example)
@@ -100,7 +102,17 @@ txtUserId = getRequestString("UserId");
 txtSQL = "SELECT * FROM Users WHERE UserId = " + txtUserId;
 
 
-XSS
+XSS - scripts are injected into a trusted website. This web application sends malicious code (possibly through a browser-side script) to the end user. When a user inputs information into a web app, the XSS could gain an attack vector.
+
+reflected - non-persistence, a malicious script is sent in a link is reflected back to the user's browsers, which might require the user to click it. (requirers user errors)
+
+stored - persistent, the script is saved on the web server/database and can be executed by any user. (doesn't need user error since it accesses the database)
+
+(example)
+
+<SCRIPT type="text/javascript">
+var adr = '../evil.php?cakemonster=' + escape(document.cookie);
+</SCRIPT>
 
 command injection
 
