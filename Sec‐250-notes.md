@@ -122,10 +122,18 @@ arbitrary commands are entered on the host operating system via a vulnerable app
 
 system("cd /var/yp && make &> /dev/null");
 
+$ ./catWrapper Story.txt
 
 ***
 
 Elements of a web app
+
+presentation layer - accessible to users via a web app. this consists of UI processes. the content delivered to the client can be developed using HTML, JavaScript, etc. It overall manages how end-users interact with the web application. (front-end client-side)
+
+business layer - This accepts user requests from the browser, processes them, and determines how the data will be accessed.
+
+data persistence - this consists of the database server, it stores relevant data for the applicated. The business layer works with this so the logic knows which database to refer and retrieve data from.
+
 
 
 Ncat
