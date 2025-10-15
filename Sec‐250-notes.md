@@ -160,7 +160,10 @@ example
 (nc -lvp 8002 bin/bash) This lets the user execute/bin/bash, which allows the attacker to read/write data or the connection. The attacker can edit data within the command line
 
 
-Certificate Authorities
+***
+
+
+Certificate Authorities - this is an organization that acts to validate the identities of entities (websites, email addresses, companies, or people).
 
 
 Cookies
