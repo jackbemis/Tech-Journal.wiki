@@ -134,7 +134,17 @@ business layer - This accepts user requests from the browser, processes them, an
 
 data persistence - this consists of the database server, it stores relevant data for the applicated. The business layer works with this so the logic knows which database to refer and retrieve data from.
 
+backend(handles logic, authentication, databse queries, and server communication
 
+databse stores and retrieves user data
+
+APIs, connects the web app to external or internial tools/serives
+
+web servers - processes and recieves requests from the client and sends back responses
+
+load balancer, distributes traffic to ensure performance
+
+cache- speeds of content delivery by temportaily storing frequently accessed data.
 
 Ncat
 
