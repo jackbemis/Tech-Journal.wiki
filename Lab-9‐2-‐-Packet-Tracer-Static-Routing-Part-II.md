@@ -9,6 +9,8 @@ In this lab I had to organize a network and then install static routing into the
 <img width="542" height="132" alt="image" src="https://github.com/user-attachments/assets/5a196b4a-d415-4f27-8505-a61944ba71a0" />
 
 * When a router doesn't have a route address in its routing table, a packet being sent outside to another network will be dropped because there will be nothing to help it. There will be no route for it to follow.
+
+* There isn't really a point for static routing, considering that dynamic routing exists. Also, doing static routing in large networks is very difficult because it can be slow to scale and can be hard to manage.
 ***
 
 I mainly had trouble figuring out the correct addresses and masks for the packet to reach its intended destination.
@@ -16,6 +18,8 @@ I mainly had trouble figuring out the correct addresses and masks for the packet
 ***
 This was the table used to help create the network
 <img width="706" height="195" alt="image" src="https://github.com/user-attachments/assets/5373aaf3-59ee-4069-9819-56a1153b86c9" />
+
+
 
 
 
