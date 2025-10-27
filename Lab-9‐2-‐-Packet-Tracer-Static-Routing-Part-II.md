@@ -1,1 +1,1 @@
-.
+In this lab I had to organize a network and then install static routing into the routers using commands.
