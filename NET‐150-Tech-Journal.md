@@ -23,3 +23,5 @@
 [Lab 6-2 Classful Subnetting](https://github.com/jackbemis/Tech-Journal/wiki/Lab-6%E2%80%902-%E2%80%90-Classful-Subnetting)
 
 [Lab 7-1 VLSM](https://github.com/jackbemis/Tech-Journal/wiki/Lab-7.1-VLSM)
+
+[Lab 9-2 - Packet Tracer Static Routing Part II](https://github.com/jackbemis/Tech-Journal/wiki/Lab-9%E2%80%902-%E2%80%90-Packet-Tracer-Static-Routing-Part-II)
