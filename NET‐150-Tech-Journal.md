@@ -25,3 +25,5 @@
 [Lab 7-1 VLSM](https://github.com/jackbemis/Tech-Journal/wiki/Lab-7.1-VLSM)
 
 [Lab 9-2 - Packet Tracer Static Routing Part II](https://github.com/jackbemis/Tech-Journal/wiki/Lab-9%E2%80%902-%E2%80%90-Packet-Tracer-Static-Routing-Part-II)
+
+[Lab 10-1 Packet Tracer - RIP Lab](url)
