@@ -26,4 +26,4 @@
 
 [Lab 9-2 - Packet Tracer Static Routing Part II](https://github.com/jackbemis/Tech-Journal/wiki/Lab-9%E2%80%902-%E2%80%90-Packet-Tracer-Static-Routing-Part-II)
 
-[Lab 10-1 Packet Tracer - RIP Lab](url)
+[Lab 10-1 Packet Tracer - RIP Lab](https://github.com/jackbemis/Tech-Journal/wiki/Lab-10%E2%80%901-Packet-Tracer-%E2%80%90-RIP-Lab/_edit)
