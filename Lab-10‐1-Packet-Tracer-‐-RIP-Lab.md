@@ -7,6 +7,9 @@ To get RIPv2 on routers on the CLI do these steps:
 
 Router rip - version 2 
 
-
 ***
+* RIP is an easier way to advertise routes compared to static routing.
+
+
+
 
