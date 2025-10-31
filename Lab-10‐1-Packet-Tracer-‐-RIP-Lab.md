@@ -10,6 +10,12 @@ Router rip - version 2
 ***
 * RIP is an easier way to advertise routes compared to static routing.
 
+* show ip route to show the route tables
+
+* This is what it would look like 
+<img width="505" height="115" alt="image" src="https://github.com/user-attachments/assets/71b5b238-c3cc-463c-bcc9-ff51e3e86b90" />
+
+
 
 
 
