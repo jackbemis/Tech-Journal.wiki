@@ -21,3 +21,10 @@ In this lab, I had to configure a VLAN in Packet Tracer
 All PC's on the same VLAN should be able to ping each other
 But, PC's on different VLANs (even on the same switch) should not be able to ping
 
+
+***
+
+
+Why can't PC's on different VLANs ping one another?
+
+	The PC’s can’t communicate with each other because VLANS segment the network at the layer 2 level. This means that the broadcast domains have been separated even though it is the same network.
