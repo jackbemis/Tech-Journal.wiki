@@ -14,4 +14,5 @@ The point of router on a stick is to have communication between the VLANS, while
 * There might be an error with one of the vlans on the router where the CLI will show that there is a native at the entd of the encapsulation.
 
 it might look like this 
-<img width="388" height="50" alt="image" src="https://github.com/user-attachments/assets/34cd7a57-aa56-43fc-a44a-66a5a904befe" />
+
+img width="388" height="50" alt="image" src="https://github.com/user-attachments/assets/34cd7a57-aa56-43fc-a44a-66a5a904befe" />
