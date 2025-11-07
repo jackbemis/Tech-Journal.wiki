@@ -27,3 +27,7 @@ it might look like this
 * You then want to type these commands in order (note that the IP address and subnet mask will need to be changed based on your network. Make sure the IP address is the one that isn't currently working.
 
 <img width="353" height="127" alt="image" src="https://github.com/user-attachments/assets/b5ac8aac-56eb-4665-85aa-cd2ac0558133" />
+
+* The goal of this is to remove the encapsulation.
+
+* After this is done, the PC's should be able to ping eachother.
