@@ -1,1 +1,1 @@
-.
+In this lab, I had to configure a router on a stick in Cisco Packet Tracer.
