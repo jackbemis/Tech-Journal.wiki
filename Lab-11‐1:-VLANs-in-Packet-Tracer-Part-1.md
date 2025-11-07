@@ -10,5 +10,9 @@ In this lab, I had to configure a VLAN in Packet Tracer
 * Image of a VLAN
 <img width="360" height="360" alt="image" src="https://github.com/user-attachments/assets/3cd85a26-7ff3-4194-8cc6-c3139ecd0297" />
 
+***
 
+* A correct VLAN setup should have 
+All PC's on the same VLAN should be able to ping each other
+But, PC's on different VLANs (even on the same switch) should not be able to ping
 
