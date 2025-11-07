@@ -5,6 +5,8 @@ In this lab, I had to configure a VLAN in Packet Tracer
 
 * Switches and routers have a tab called the VLAN database. This will let you number and name a VLAN.
 
+* For example number - 10 VLAN name ENG (engineering)
+
 * You then want to configure trunk ports and checkmark the VLANs you created.
 
 * Image of a VLAN
