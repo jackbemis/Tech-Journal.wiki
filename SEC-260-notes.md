@@ -78,6 +78,12 @@ Before all of this,
 change hostname and password and root password for CA vm
 make sure sshd is running and allow port 22
 
+sudo systemctl start sshd
+
+sudo firewall-cmd --permanent --add-service=ssh
+
+systemctl firewall-cmd --reload
+
 
 Web server
 openssl genrsa -out websrv.key 2048
