@@ -24,8 +24,12 @@ and an update dnf install -y
 
 Create  user and make it apart of the admin
 "useradd -m "name" && sudo passwd "name""
+
+
 "sudo usermod -ag wheel jack (and do root accounts password "sudo passwd root"
-and then set hostname permanently "sudo hostnamectl set-hostname lastnameVM"
+
+and then set hostname permanently
+ "sudo hostnamectl set-hostname lastnameVM"
 
 always use systemctl restart httpd after doing anything
 
