@@ -26,7 +26,7 @@ Create  user and make it apart of the admin
 "sudo useradd -m "name" && sudo passwd "name""
 
 
-"sudo usermod -ag wheel jack (and do root accounts password "sudo passwd root"
+"sudo usermod -aG wheel jack (and do root accounts password "sudo passwd root"
 
 and then set hostname permanently
  "sudo hostnamectl set-hostname lastnameVM"
