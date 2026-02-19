@@ -23,7 +23,7 @@ and an update dnf install -y
 ***
 
 Create  user and make it apart of the admin
-"useradd -m "name" && sudo passwd "name""
+"sudo useradd -m "name" && sudo passwd "name""
 
 
 "sudo usermod -ag wheel jack (and do root accounts password "sudo passwd root"
