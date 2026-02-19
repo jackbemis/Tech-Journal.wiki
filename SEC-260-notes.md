@@ -7,6 +7,9 @@ check if hostname is active
 verify firewall is ok
 sudo firewall-cmd --query-port="any port number"/tcp
 
+restart firewall
+sudo firewall-cmd --reload
+
 test server
 curl -s http://Your.IP.HERE | grep -i "powered by rocky linux
 
@@ -64,6 +67,8 @@ title
 words
 </body>
 </html>
+
+***
 
 
 
