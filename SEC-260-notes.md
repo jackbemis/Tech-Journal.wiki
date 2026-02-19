@@ -45,6 +45,9 @@ Allows port 80 and 008.
 
 sudo firewall-cmd --permanent --add-port=80/tcp (or 8008)
 
+also for 8008 you might need to vi into
+/etc/httpd/conf/httpd.conf and enter listen 8008 next to listen 80
+
 ***
 install lynx to use web browser
 dnf install -y lynx
