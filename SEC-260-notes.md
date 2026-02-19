@@ -13,7 +13,7 @@ sudo firewall-cmd --reload
 test server
 curl -s http://Your.IP.HERE | grep -i "powered by rocky linux
 
-
+Cat certifiactes /root/websrv.crt  orkey or cacert.pem
 optional packeges
 "dnf install -y"
 dnf-plugins-core
@@ -74,6 +74,42 @@ words
 ***
 now the cert authority stuff (kill me)
 
+Before all of this,
+change hostname and password and root password for CA vm
+make sure sshd is running and allow port 22
+
+
+Web server
+openssl genrsa -out websrv.key 2048
+
+Ca
+openssl genrsa -out cakey.pem 2048
+
+
+CA
+openssl req -new -x509 -key cakey.pem -out cacert.pem -days 365
+
+Web server
+openssl req -new -key websrv.key -out websrv.csr
+
+CA 
+vi /etc/ssh/sshd_config
+PermitRootLogin yes (get rid of #)
+systemctl restart sshd
+
+Web server
+scp websrv.csr root@CA_IP_address>:/root?
+
+CA
+openssl x509 -req -in websrv.csr -CA cacert.pem -CAkey cakey.pem -Cacreateserial -out websrv.crt -day 365
+
+Web server
+vi /etc/ssh/sshd_config
+PermitRootLogin yes (get rid of #)
+systemctl restart sshd
+
+CA
+scp websrv.crt root@<WEBSERVER_IP_ADDRESS>:/root/
 
 
 
