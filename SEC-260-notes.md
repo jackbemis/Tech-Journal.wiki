@@ -111,6 +111,22 @@ systemctl restart sshd
 CA
 scp websrv.crt root@<WEBSERVER_IP_ADDRESS>:/root/
 
+***
+
+
+HTTPs 
+put the websrv.crt in /etc/pki/tls/certs and websrv.key in /etc/pki/tls/private
+sudo cp /etc/pki/tls/certs
+sudo cp /etc/pki/tls/private
+
+dnf install mod_ssl -y
+
+then vi /etc/httpd/conf.d/ssl.conf
+
+and change the crt and key file to websrv.key or crt
+
+finally, reload the firewall
+sudo firewall-cmd --reload
 
 
 
