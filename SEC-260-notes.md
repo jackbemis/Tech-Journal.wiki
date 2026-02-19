@@ -40,7 +40,7 @@ sudo dnf install httpd -y
 
 ***
 enable http daemon and apache service
-sudo systemctl enable httpd && systemctl start httpd && sudo systemctl status httpd | grep-i "active"
+sudo systemctl enable httpd && systemctl start httpd && sudo systemctl status httpd | grep -i "active"
 
 
 ***
