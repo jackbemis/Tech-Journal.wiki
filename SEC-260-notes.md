@@ -91,7 +91,7 @@ systemctl firewall-cmd --reload
 Install openssl on both
 
 Web server
-openssl genrsa -out websrv.key 2048 i
+openssl genrsa -out websrv.key 2048
 
 Ca
 openssl genrsa -out cakey.pem 2048
