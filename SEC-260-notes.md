@@ -138,7 +138,10 @@ then vi /etc/httpd/conf.d/ssl.conf
 
 and change the crt and key file to websrv.key or crt
 
-finally, reload the firewall
+
+finally, allow 443 in the firewall(https)
+
+reload the firewall
 sudo firewall-cmd --reload
 
 
