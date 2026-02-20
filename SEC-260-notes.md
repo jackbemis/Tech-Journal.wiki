@@ -112,7 +112,7 @@ Web server
 scp websrv.csr root@CA_IP_address:/root/
 
 CA
-openssl x509 -req -in websrv.csr -CA cacert.pem -CAkey cakey.pem -Cacreateserial -out websrv.crt -day 365
+openssl x509 -req -in websrv.csr -CA cacert.pem -CAkey cakey.pem -Cacreateserial -out websrv.crt -days 365
 
 Web server
 vi /etc/ssh/sshd_config
