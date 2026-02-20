@@ -80,7 +80,7 @@ now the cert authority stuff (kill me)
 
 Before all of this,
 change hostname and password and root password for CA vm
-make sure sshd is running and allow port 22
+make sure sshd is running and allow port 22 ON BOTH MACHINES
 
 sudo systemctl start sshd
 
@@ -90,6 +90,8 @@ systemctl firewall-cmd --reload
 
 Install openssl on both
 
+
+sudo -i for root in both of these
 Web server
 openssl genrsa -out websrv.key 2048
 
