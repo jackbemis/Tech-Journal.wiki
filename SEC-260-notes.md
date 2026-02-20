@@ -88,9 +88,10 @@ sudo firewall-cmd --permanent --add-service=ssh
 
 systemctl firewall-cmd --reload
 
+Install openssl on both
 
 Web server
-openssl genrsa -out websrv.key 2048
+openssl genrsa -out websrv.key 2048 i
 
 Ca
 openssl genrsa -out cakey.pem 2048
