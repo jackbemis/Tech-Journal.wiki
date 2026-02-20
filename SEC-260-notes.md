@@ -109,7 +109,7 @@ PermitRootLogin yes (get rid of #)
 systemctl restart sshd
 
 Web server
-scp websrv.csr root@CA_IP_address>:/root?
+scp websrv.csr root@CA_IP_address>:/root/
 
 CA
 openssl x509 -req -in websrv.csr -CA cacert.pem -CAkey cakey.pem -Cacreateserial -out websrv.crt -day 365
