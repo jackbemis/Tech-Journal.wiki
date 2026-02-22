@@ -64,26 +64,16 @@ sudo cd /var/www/html
 use vi to create html (sudo vi index.html)
 
 example of html
-<html
-
-<head
-
+<html?
+<head?
 <title
-
 title
-
 </title
-
 </head
-
 <body
-
 <words
-
 </body
-
 </html
-
 ***
 now the cert authority stuff (kill me)
 
