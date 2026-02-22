@@ -64,16 +64,16 @@ sudo cd /var/www/html
 use vi to create html (sudo vi index.html)
 
 example of html
-<html>
-<head>
-<title>
-title
-</title>
-</head>
-<body?
-words
-</body>
-</html>
+"<html>"
+"<head>"
+"<title>"
+"title"
+"</title>"
+"</head>"
+"<body"
+"words"
+"</body>"
+"</html>"
 
 ***
 now the cert authority stuff (kill me)
@@ -114,7 +114,7 @@ Web server
 scp websrv.csr root@CA_IP_address:/root/
 
 CA
-openssl x509 -req -in websrv.csr -CA cacert.pem -CAkey cakey.pem -Cacreateserial -out websrv.crt -days 365
+openssl x509 -req -in websrv.csr -CA cacert.pem -CAkey cakey.pem -CAcreateserial -out websrv.crt -days 365
 
 Web server
 vi /etc/ssh/sshd_config
