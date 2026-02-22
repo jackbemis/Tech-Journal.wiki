@@ -61,7 +61,7 @@ Creating html page
 
 sudo cd /var/www/html
 
-use vi to create html
+use vi to create html (sudo vi index.html) d
 
 example of html
 <html>
