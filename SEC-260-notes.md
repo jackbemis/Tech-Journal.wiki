@@ -104,8 +104,7 @@ openssl genrsa -out cakey.pem 2048
 CA
 openssl req -new -x509 -key cakey.pem -out cacert.pem -days 365
 
-Web server
-openssl req -new -key websrv.key -out websrv.csr
+Web server openssl req -new -key websrv.key -out websrv.csr
 
 CA 
 vi /etc/ssh/sshd_config
