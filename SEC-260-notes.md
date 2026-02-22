@@ -93,9 +93,9 @@ Install openssl on both
 
 
 sudo -i for root in both of these
-Web server
 
-openssl genrsa -out websrv.key 2048
+
+Web server  openssl genrsa -out websrv.key 2048
 
 Ca
 openssl genrsa -out cakey.pem 2048
