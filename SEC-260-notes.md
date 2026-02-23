@@ -147,8 +147,4 @@ sudo firewall-cmd --reload
 
 example of an absolute link
 "
-<a
-
-href="http://192.168.3.142/sales/Sep2024/flyer.html">September Sales Flyer
-
-</a>" 
+<a href="http://192.168.3.142/path/path/example.html">name shown to user</a>" 
