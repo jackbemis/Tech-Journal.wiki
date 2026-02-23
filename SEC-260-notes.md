@@ -145,5 +145,7 @@ finally, allow 443 in the firewall(https)
 reload the firewall
 sudo firewall-cmd --reload
 
-
-
+example of an absolute link
+<a>
+href="http://192.168.3.142/sales/Sep2024/flyer.html">September Sales Flyer
+</a> 
