@@ -31,4 +31,4 @@ In order to do this, we went through various steps
 
 * One of the settings on the firewall VM was something called pftop. I found out that it shows statistics related to the firewall, such as a view of the state table, traffic, ip addresses, packet transfer, etc. [source](https://docs.netgate.com/pfsense/en/latest/monitoring/status/pftop.html#pftop-on-the-console)
 
-* Upstream gateway - It's basically a gateway that moves traffic from a firewall outbound in this [source](https://forum.netgate.com/topic/149257/upstream-gateway-vs-default-gateway)
+* Upstream gateway - It's basically a gateway that moves traffic from a firewall outbound towards the internet or some external network. [source](https://forum.netgate.com/topic/149257/upstream-gateway-vs-default-gateway)
