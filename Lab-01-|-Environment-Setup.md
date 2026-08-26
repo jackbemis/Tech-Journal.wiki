@@ -6,8 +6,9 @@ We used a PFSense firewall to allow us to route between a LAN and WAN
 
 ***
 In order to do this, we went through various steps
+
 1. 
 2322
 
-2. 34234
+2. 
 234234
