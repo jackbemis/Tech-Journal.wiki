@@ -7,8 +7,23 @@ We used a PFSense firewall to allow us to route between a LAN and WAN
 ***
 In order to do this, we went through various steps
 
-1. After assining the correct adapters to our VMS, we went into the fw(firewall)01 VM. 
+1. After assigning the correct adapters to our VMS, we went into the fw(firewall)01 VM. 
 * There were various options such as logout, shell, enable sshd, reboot system, etc. A lot of them were self-explanatory
 <img width="598" height="213" alt="image" src="https://github.com/user-attachments/assets/4a04035a-c47b-4855-b20e-8eaefe3eb117" />
 
-2. We first had to assign intefaces to our WAN and LAN
+2. We first had to assign interfaces to our WAN and LAN
+* We didn't configure VLAN
+* We changed the LAN and WAN interface name
+
+3. We then set an interface ip address for both the WAN and LAN
+* We did not use DHCP
+* We used our WAN IP address (found in Google Sheets)
+* We used a /24 subnet mask
+* We didn't use IPv6 or DHCP
+* We finally used https
+
+4. The following steps took place on the Windows 10 VM. We used the setup wizard for pfSense to be successfully connected.
+* We unchecked RFC1918, which stopped private networks from using the WAN to enter.
+
+
+
