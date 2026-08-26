@@ -25,5 +25,7 @@ In order to do this, we went through various steps
 4. The following steps took place on the Windows 10 VM. We used the setup wizard for pfSense to be successfully connected.
 * We unchecked RFC1918, which stopped private networks from using the WAN to enter.
 
+***
+# un
 
 
