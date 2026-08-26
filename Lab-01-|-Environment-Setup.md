@@ -34,3 +34,8 @@ In order to do this, we went through various steps
 * Upstream gateway - It's basically a gateway that moves traffic from a firewall outbound towards the internet or some external network.[source](https://forum.netgate.com/topic/149257/upstream-gateway-vs-default-gateway)
 
 *  The default gateway is the router that we use in order to send packets/data from inside the network to outside the network.
+
+***
+# Troubleshooting
+
+* During the lab, I came across an issue regarding deliverable 2. I was not able to ping google.com. I then tried pinging 8.8.8.8, which worked. I knew that this had to be a DNS issue, so I retraced my steps in the lab. As a sort of compromise, I added a secondary DNS address (8.8.8.8) to use, which then allowed me to complete the deliverable.
