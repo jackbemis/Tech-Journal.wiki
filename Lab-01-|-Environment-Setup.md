@@ -27,8 +27,10 @@ In order to do this, we went through various steps
 * We unchecked RFC1918, which stopped private networks from using the WAN to enter.
 
 ***
-# unfamiliar terms and vocab
+# terms and vocab
 
 * One of the settings on the firewall VM was something called pftop. I found out that it shows statistics related to the firewall, such as a view of the state table, traffic, ip addresses, packet transfer, etc. [source](https://docs.netgate.com/pfsense/en/latest/monitoring/status/pftop.html#pftop-on-the-console)
 
-* Upstream gateway - It's basically a gateway that moves traffic from a firewall outbound towards the internet or some external network. [source](https://forum.netgate.com/topic/149257/upstream-gateway-vs-default-gateway)
+* Upstream gateway - It's basically a gateway that moves traffic from a firewall outbound towards the internet or some external network.[source](https://forum.netgate.com/topic/149257/upstream-gateway-vs-default-gateway)
+
+*  The default gateway is the router that we use in order to send packets/data from inside the network to outside the network.
