@@ -42,13 +42,21 @@ Active directory and domain services (AD DS)
 
 *  It's a management tool that organizes objects (users, computers, resources, etc)
 
-Domain - groups of devices apart of the database
+Domain 
 
-Tree - Domains linked together
+* Groups of devices apart of the database
 
-Forest - Top-level collection of trees and domains
+Tree 
 
-Domain controller - the server that runs the AD DS software and manages authentication and login requests.
+* Domains linked together
+
+Forest 
+
+* Top-level collection of trees and domains
+
+Domain controller 
+
+* the server that runs the AD DS software and manages authentication and login requests.
 
 
 
