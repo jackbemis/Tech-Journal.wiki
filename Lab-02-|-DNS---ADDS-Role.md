@@ -19,8 +19,13 @@ After rebooting, we wanted to add a DNS record.
 
 * We then created a reverse primary lookup zone.
 
+<img width="410" height="320" alt="image" src="https://github.com/user-attachments/assets/e6331ec3-ae1e-45b6-b959-b055f1888098" />
 
+We then went to AD DS to create domain users 
 
+<img width="626" height="254" alt="image" src="https://github.com/user-attachments/assets/74094107-855f-419b-ace2-9ea2e313a46d" />
+
+Under name. Local, we selected New --> User and created two users. one apart of the admin domain
 
 
 
