@@ -56,7 +56,15 @@ Forest
 
 Domain controller 
 
-* the server that runs the AD DS software and manages authentication and login requests.
+* The server that runs the AD DS software and manages authentication and login requests.
+
+
+***
+Issues/Troubleshooting# 
+
+I didn't have any major issues during this lab that I needed to troubleshoot.
+
+
 
 
 
