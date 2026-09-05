@@ -40,5 +40,15 @@ Under name. Local, we selected New --> User and created two users. one apart of 
 
 Active directory and domain services (AD DS)
 
+*  It's a management tool that organizes objects (users, computers, resources, etc)
+
+Domain - groups of devices apart of the database
+
+Tree - Domains linked together
+
+Forest - Top-level collection of trees and domains
+
+Domain controller - the server that runs the AD DS software and manages authentication and login requests.
+
 
 
