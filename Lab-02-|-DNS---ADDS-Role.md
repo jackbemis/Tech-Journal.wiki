@@ -34,5 +34,11 @@ Under name. Local, we selected New --> User and created two users. one apart of 
 <img width="622" height="539" alt="image" src="https://github.com/user-attachments/assets/e97d4b4c-ab35-42bf-9d96-f72abd2b2659" />
 
 
+***
+
+# Vocab
+
+Active directory and domain services (ADDS)
+
 
 
