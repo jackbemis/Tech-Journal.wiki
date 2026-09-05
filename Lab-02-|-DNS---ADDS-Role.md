@@ -38,7 +38,7 @@ Under name. Local, we selected New --> User and created two users. one apart of 
 
 # Vocab
 
-Active directory and domain services (ADDS)
+Active directory and domain services (AD DS)
 
 
 
