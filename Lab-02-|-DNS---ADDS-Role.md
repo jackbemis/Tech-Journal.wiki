@@ -25,7 +25,14 @@ We then went to AD DS to create domain users
 
 <img width="626" height="254" alt="image" src="https://github.com/user-attachments/assets/74094107-855f-419b-ace2-9ea2e313a46d" />
 
-Under name. Local, we selected New --> User and created two users. one apart of the admin domain
+Under name. Local, we selected New --> User and created two users. one apart of the admin domain, one not. 
+
+* We finally went back to the work station to add it to the domain. We used the new dns server (ethernet properties)
+
+* We then went to computer name and domain changers to add the workstation to the domain with the new account 
+
+<img width="622" height="539" alt="image" src="https://github.com/user-attachments/assets/e97d4b4c-ab35-42bf-9d96-f72abd2b2659" />
+
 
 
 
