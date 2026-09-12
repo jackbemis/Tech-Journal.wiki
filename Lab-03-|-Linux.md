@@ -16,6 +16,9 @@
 * sudo -i - provides permission elevation for a longer time.
 * history - Shows the history of your commands; can be combined with "-w" to delete bash history
 * Bash_history - Shows all of your bash commands that you have executed.
+* Journalctl- shows the system logs
+* newgrp - log into a new group
+* id -Displays user information
 
 ***
 # Troubleshooting
