@@ -8,6 +8,16 @@
 * We also used SSH from our wkst01 VM to our dhcp01 VM. We also learned basic commands for navigating our environment.
 
 ***
+# Nmtui tutorial
+* Type nmtui and execute the command
+* Select "Edit a connection"
+* Select your chosen connection
+* Navigate to ipv4 configuration and make sure it is set to Manual
+* For addresses, type in your chosen IP address and CIDR notation
+* Enter you gateway
+* Enter your DNS server
+* Select ok
+
 # Vocab/commands
 
 * nmtui - provides a network management interface.
