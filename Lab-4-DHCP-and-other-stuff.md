@@ -66,7 +66,7 @@ groupadd something
 
 sudo usermod -aG somegroup someperson
 
-* To change permissions we used the chmod command 
+We also had to change permissions we used the chmod command 
 Example chmod g+rwx /randomgroup 
 G = group
 O = other
@@ -74,6 +74,10 @@ U = Owner
 
 + - adds or removes permissions
 
+*We also changed the group ownerships of files, 
+
+Chgrp can modify the group
+example: chgrp somegroup /somegroup
 
 
 
