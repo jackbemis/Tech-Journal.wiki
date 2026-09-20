@@ -55,5 +55,8 @@ journctl -u sshd only shows login failures related to SSH
 
 The structures between the two are also different.
 
+***
+Linux File Permissions
+
 
 
