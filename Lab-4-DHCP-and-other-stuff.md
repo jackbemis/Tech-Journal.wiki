@@ -50,5 +50,10 @@ Wireshark DHCP items
 ***
 ### Difference between /var/log/btmp and Journalctl -u sshd
 
+/var/logs/btmp shows all the login failures,
+journctl -u sshd only shows login failures related to SSH
+
+The structures between the two are also different.
+
 
 
