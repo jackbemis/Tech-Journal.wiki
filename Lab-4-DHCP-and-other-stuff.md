@@ -60,11 +60,11 @@ The structures between the two are also different.
 
 ***
 * We first created groups 
-groupadd something
+Example groupadd something
 
 * We then added users to those groups
 
-sudo usermod -aG somegroup someperson
+Example sudo usermod -aG somegroup someperson
 
 We also had to change permissions we used the chmod command 
 Example chmod g+rwx /randomgroup 
@@ -78,6 +78,7 @@ U = Owner
 
 Chgrp can modify the group
 example: chgrp somegroup /somegroup
+
 
 
 
