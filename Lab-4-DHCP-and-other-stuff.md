@@ -10,6 +10,45 @@
 # LAB 04
 
 ***
-## Summery
+## Summary
+
+* We installed dhcp-server on the DHCPVM.
+* We had to use vi edit the dhcpd.conf file to configure it for our domain. 
+
+The format look a bit like this
+subnet x.x.x.x netmask x.x.x.x {
+option routers x.x.x.x;
+option subnet-mask x.x.x.x;
+option domain-name "x.local';
+option domain-name-servers x.x.x.x;
+range x.x.x.x x.x.x.x;
+}
+
+* We then started the service and configured the firewall to allow dhcp requests.
+firewall--cmd --add-service=dhcp --permanent
+
+* We then turned on DHCP in our windows workstation VM and made sure that it was working.
+
+ * We ran wireshark to capture the DHCP process as well.
+
+
+***
+Wireshark DHCP items
+
+* DHCP ACK - Finalizes the lease for the IP address
+
+* DHCP Release - The device tells the router that it doesn't need the IP address it is assigned.
+
+* DHCP Discover - The broadcast message that tries to find the DHCP server
+
+***
+# Securing SSH
+## Intro
+* we secured SSH by first going into the sshd_config file and setting PermitRootLogin to No
+* We also had to login as root and go to ssh_config.d to make sure that the command wasn't being overridden
+
+***
+### Difference between /var/log/btmp and Journalctl -u sshd
+
 
 
