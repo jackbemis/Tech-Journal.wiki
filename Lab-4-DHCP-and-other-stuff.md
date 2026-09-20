@@ -56,7 +56,25 @@ journctl -u sshd only shows login failures related to SSH
 The structures between the two are also different.
 
 ***
-Linux File Permissions
+# Linux File Permissions
+
+***
+* We first created groups 
+groupadd something
+
+* We then added users to those groups
+
+sudo usermod -aG somegroup someperson
+
+* To change permissions we used the chmod command 
+Example chmod g+rwx /randomgroup 
+G = group
+O = other
+U = Owner
+
++ - adds or removes permissions
+
+
 
 
 
