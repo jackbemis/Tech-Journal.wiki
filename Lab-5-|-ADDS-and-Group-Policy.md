@@ -3,6 +3,10 @@
 ***
 ## Plan for practicing
 
+* I will be going over labs and redoing them constantly. It shouldn't take too long to do each one
+* I want to get to the point where I don't have to think about what I'm doing.
+* My main method is using my snapshots to constantly go back.
+
 
 
 ***
