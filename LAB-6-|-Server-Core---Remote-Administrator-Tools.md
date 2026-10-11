@@ -27,5 +27,8 @@ I then used Server Manager to create FS01 on a server.
 *** 
 # Research
 
+I wanted to get more information on FSRM. I found an article relating to it 
+https://docs.aws.amazon.com/fsx/latest/WindowsGuide/managing-files-fsrm.html
+
 For my research, I used this video to help me map my share and a drive using groups policy
 https://www.youtube.com/watch?v=bJC_3ryAx2s&t=128s
