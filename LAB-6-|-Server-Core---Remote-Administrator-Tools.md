@@ -10,10 +10,17 @@ I also changed the hostname and added it to the domain.
 
 I installed the File Server and Resource Manager as well.
 
-I then used Server Manager to make FS01 on a server.
-I also created a share for fs01.
+I then used Server Manager to create FS01 on a server.
+
+* I also created a share for FS01.
+
+* I also created a group policy to map a share to another drive.
 
 
+***
+# Troubleshoot
+
+* During the lab, I encountered an issue relating to network discovery. On my workstation VM, I was unable to view my FS01/sales share on the Alice account, even though I added her to the group. To fix this, I ran the Run command (Windows + R) and typed in my share \\fs01-jack\Sales, and then I was able to view my share and write in it. 
 
 *** 
 # Research
