@@ -9,6 +9,7 @@ I also changed the hostname and added it to the domain.
 <img width="611" height="381" alt="image" src="https://github.com/user-attachments/assets/28e5e8f6-3a84-48ba-97b1-f244ff599a97" />
 
 I installed the File Server and Resource Manager as well.
+
 I then used Server Manager to make FS01 on a server.
 I also created a share for fs01.
 
