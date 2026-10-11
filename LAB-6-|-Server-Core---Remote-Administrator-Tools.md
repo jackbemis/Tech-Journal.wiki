@@ -11,7 +11,7 @@ I also changed the hostname and added it to the domain.
 
 
 *** 
-* Research
+# Research
 
 For my research, I used this video to help me map my share and a drive using groups policy
 https://www.youtube.com/watch?v=bJC_3ryAx2s&t=128s
