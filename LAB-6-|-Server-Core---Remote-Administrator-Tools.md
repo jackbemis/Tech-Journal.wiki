@@ -5,6 +5,7 @@ In this lab, I set up a Windows VM (Server Core machine) and configured it to ac
 # Summery
 I first configured my Windows Server machine with the proper addresses (IP, DNS, Gateway)
 I also changed the hostname and added it to the domain.
+
 <img width="611" height="381" alt="image" src="https://github.com/user-attachments/assets/28e5e8f6-3a84-48ba-97b1-f244ff599a97" />
 
 
