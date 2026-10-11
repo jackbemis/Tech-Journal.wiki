@@ -15,7 +15,9 @@ I then used Server Manager to create FS01 on a server.
 * I also created a share for FS01.
 
 * I also created a group policy to map a share to another drive.
+<img width="294" height="113" alt="image" src="https://github.com/user-attachments/assets/7b048820-f970-4037-a3d5-0dc6d394bacd" />
 
+<img width="535" height="184" alt="image" src="https://github.com/user-attachments/assets/f796ec07-830f-46b5-b5db-9321fc406114" />
 
 ***
 # Troubleshoot
