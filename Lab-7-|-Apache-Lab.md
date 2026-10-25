@@ -20,6 +20,10 @@ This entry is dedicated to The Apache Lab
 
 ***
 # Linux domain joining
-* We first
+* We first Installed realmd samba samba-common oddjob oddjob-mkhomedir sssd
+
+Sudo realm join --user=jack-adm@JACK.LOCAL jack.local
+
+To make sure that we are in the realm, we typed realm list which showed us apart of it
 
 
