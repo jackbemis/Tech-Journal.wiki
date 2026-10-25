@@ -24,6 +24,19 @@ This entry is dedicated to The Apache Lab
 
 Sudo realm join --user="user-adm"@"USER.LOCAL" user.local
 
-To make sure that we are in the realm, we typed realm list which showed us apart of it
+* To make sure that we are in the realm, we typed realm list which showed us apart of it
+
+***
+# Apache installation
+
+* we installed apache using the command "sudo dnf install httpd"
+
+* Next, we enabled httpd and started it.
+
+*We also had to let ports through the firewall (http(80) and https(443)
+sudo firewall-cmd --zone=public --add-port=80/tcp --permanent
+
+sudo firewall-cmd --zone=public --add-port=443/tcp --permanent
+
 
 
